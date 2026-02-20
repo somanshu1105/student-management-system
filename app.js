@@ -1,4 +1,4 @@
-function login(user) {
+const login = (user) => {
   if (user.role === "student") {
     return "Student Dashboard";
   }
@@ -6,5 +6,5 @@ function login(user) {
     return "Admin Dashboard";
   }
   return "Unauthorized";
-}
+};
 module.exports = login;
