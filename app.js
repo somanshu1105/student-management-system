@@ -1,12 +1,10 @@
 function login(user) {
-  if (user.type === "student") {
-    return "Student Area";
+  if (user.role === "student") {
+    return "Student Dashboard";
   }
-
-  if(user.type === "admin") {
-    return "Admin Area";
+  if(user.role === "admin"){
+    return "Admin Dashboard";
   }
-
-  return "Access Blocked";
+  return "Unauthorized";
 }
 module.exports = login;
